@@ -1,6 +1,6 @@
 I built the project Mindr for myself. It it is a work in progress therefore there are open tasks be done to enhance the security and functionality of the app. It intends to become a an app where I can collect and write various notes in my logged in account and publish single selected thoughts for not logged in users to be read. It's a blog post app.
 
-The JavaScript Frontend is built upon a Django Backend. Such things as user registration, login and authentication are handled by django. while React provides a comprehensible feature rich graphical user interface for the authors to create and edit their articles.
+The JavaScript Frontend is built upon a Django Backend. User registration, login and authentication are handled by django. while React provides a comprehensible feature rich graphical user interface for the authors to create and edit their articles.
 
 To start the project `docker compose up` should be executed from within the root directory.
 
