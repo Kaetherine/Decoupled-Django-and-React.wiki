@@ -2,6 +2,12 @@ I built the project Mindr for myself. It it is a work in progress therefore ther
 
 The JavaScript Frontend is built upon a Django Backend. Such things as user registration, login and authentication are handled by django. while React provides a comprehensible feature rich graphical user interface for the authors to create and edit their articles.
 
+Register:
+<img src="https://github.com/user-attachments/assets/dadda09c-cf9f-4dce-a1d3-4442a7d34849" />
+
+Login:
+<img src="https://github.com/user-attachments/assets/526fffde-6d23-49fb-8896-375a284c4d3d" />
+
 Django Rest Framework is used to build the API Service:
 <img src="https://github.com/user-attachments/assets/5711d900-b53b-4b44-9ca6-897792151218" />
 
@@ -16,10 +22,3 @@ Articles can be searched for using the Search Bar:
 
 Clicking directly on the text of an article opens a focus-reader mode:
 <img src="https://github.com/user-attachments/assets/b6662c74-403a-4eaa-9f50-75793186bcfd" />
-
-Register.
-<img src="https://github.com/user-attachments/assets/dadda09c-cf9f-4dce-a1d3-4442a7d34849" />
-
-Login:
-<img src="https://github.com/user-attachments/assets/526fffde-6d23-49fb-8896-375a284c4d3d" />
-
