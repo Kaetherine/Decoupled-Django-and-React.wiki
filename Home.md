@@ -1,49 +1,25 @@
-Welcome to the Decoupled-Django-and-React wiki!
-This project intended to create a Django web app with a javascript frontend using React.
+I built the project Mindr for myself. It it is a work in progress therefore there are open tasks be done to enhance the security and functionality of the app. It intends to become a an app where I can collect and write various notes in my logged in account and publish single selected thoughts for not logged in users to be read. It's a blog post app.
 
-http://localhost:8000/api/users/:
-![image](https://user-images.githubusercontent.com/81876912/223446322-a2555101-ae4e-428e-905c-5facb7b50f27.png)
+The JavaScript Frontend is built upon a Django Backend. Such things as user registration, login and authentication are handled by django. while React provides a comprehensible feature rich graphical user interface for the authors to create and edit their articles.
 
-Home:
-![image](https://user-images.githubusercontent.com/81876912/223444199-c3efd8d1-a486-42b5-b18f-c9cf1e0bb684.png)
+Django Rest Framework is used to build the API Service:
+<img width="1334" height="695" alt="image" src="https://github.com/user-attachments/assets/5711d900-b53b-4b44-9ca6-897792151218" />
 
-Articles:
-![image](https://user-images.githubusercontent.com/81876912/223445097-38dd3dcc-9b43-4958-9dcd-8832816de414.png)
+A React-Frontend is placed on top of it:
+<img width="1489" height="699" alt="image" src="https://github.com/user-attachments/assets/c9d37b14-89aa-4fa2-bb94-3291f20e8458" />
 
-![image](https://user-images.githubusercontent.com/81876912/223444606-5e35c35f-6e1c-4c9d-ba6a-459976577821.png)
+Articles can be added by clicking the plus-symbol:
+<img width="1482" height="613" alt="image" src="https://github.com/user-attachments/assets/bcf6c5e5-758b-47cb-a30b-2c71c693795d" />
 
-Edit and delete articles:
-![image](https://user-images.githubusercontent.com/81876912/223445454-d2866d45-a14a-4524-9c60-1dcaa8828ba7.png)
+Articles can be searched for using the Search Bar:
+<img width="1490" height="456" alt="image" src="https://github.com/user-attachments/assets/86732edd-6648-4a96-af80-c0fbf33ab885" />
 
-![image](https://user-images.githubusercontent.com/81876912/223444780-6b48ffbc-6193-4e9a-9e3f-9dc8f0ba56d1.png)
+Clicking directly on the text of an article opens a focus-reader mode:
+<img width="1491" height="897" alt="image" src="https://github.com/user-attachments/assets/b6662c74-403a-4eaa-9f50-75793186bcfd" />
 
-Project Set Up Ipsum & Dolor on Windows 11
+Register.
+<img width="1507" height="728" alt="image" src="https://github.com/user-attachments/assets/dadda09c-cf9f-4dce-a1d3-4442a7d34849" />
 
-1. make sure you have javascript, python and pip installed
-2. install django and django rest framework and react-router-dom
-
-python -m pip install Django
-pip install djangorestframework
-npm install react-router-dom@6
-python -m pip install django-cors-headers
-
-3. cd into directory Project_Ipsum_and_dolor/APIProject and start the server
-
-python manage.py runserver
-
-4. cd into directory Project_Ipsum_and_dolor/mysite_react in a new terminal and start the server
-npm run dev
-
-5. go to http://localhost:5173/ to the frontend
-6. got to http://localhost:8000/api/articles/ to see the django rest api
-
-
-optional: create user account
-
-7. cd into directory Project_Ipsum_and_dolor/APIProject in a new terminal and run the following command
-python manage.py createsuperuser
-
-8. follow the instructions to make your own user account
-
-9. got to http://localhost:8000/admin and log yourself in
+Login:
+<img width="1501" height="683" alt="image" src="https://github.com/user-attachments/assets/526fffde-6d23-49fb-8896-375a284c4d3d" />
 
